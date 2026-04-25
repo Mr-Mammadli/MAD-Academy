@@ -1,0 +1,657 @@
+.navbar {
+    padding: 25px 5px;
+    background-color: transparent;
+    width: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+}
+.mainIcons{
+    color: white;
+    font-size: 20px;
+}
+.scrolled .mainIcons{
+    color: black;
+    font-size: 20px;
+}
+
+/* Badge on nav icons */
+.nav-icon-badge-wrap {
+    position: relative;
+}
+
+.nav-icon-badge-wrap a {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+}
+
+.nav-badge {
+    position: absolute;
+    top: -8px;
+    right: -10px;
+    min-width: 18px;
+    height: 18px;
+    padding: 0 4px;
+    border-radius: 10px;
+    background: #e6af2e;
+    color: #1a1a2e;
+    font-size: 11px;
+    font-weight: 900;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    line-height: 1;
+    animation: badgePop 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.6) both;
+}
+
+@keyframes badgePop {
+    from { transform: scale(0); }
+    to   { transform: scale(1); }
+}
+
+.lang-switcher {
+    position: relative;
+}
+
+.lang-btn {
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 8px;
+    padding: 5px 12px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 700;
+    color: white; /* Default state */
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    user-select: none;
+    transition: background 0.2s;
+    letter-spacing: 0.5px;
+}
+
+.lang-btn:hover {
+    background: rgba(255,255,255,0.25);
+}
+
+.lang-arrow {
+    font-size: 10px;
+    opacity: 0.8;
+}
+
+.lang-dropdown {
+    position: absolute;
+    top: calc(100% + 10px);
+    left: 50%;
+    transform: translateX(-50%);
+    background: #1a1a2e;
+    border: 1px solid rgba(255,255,255,0.1);
+    border-radius: 12px;
+    overflow: hidden;
+    min-width: 80px;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.4);
+    z-index: 100;
+    animation: langDropIn 0.2s ease;
+}
+
+@keyframes langDropIn {
+    from { opacity: 0; transform: translate(-50%, -6px); }
+    to   { opacity: 1; transform: translate(-50%, 0); }
+}
+
+.lang-option {
+    padding: 10px 20px;
+    color: #ccc;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    text-align: center;
+    transition: all 0.2s;
+    letter-spacing: 0.5px;
+}
+
+.lang-option:hover {
+    background: rgba(255,255,255,0.1);
+    color: white;
+}
+
+.lang-active {
+    color: #e6af2e !important;
+    background: rgba(230, 175, 46, 0.1);
+}
+
+/* Base navbar styles for language button */
+#nav.navbar .lang-btn, 
+#nav.navbar .lang-btn .lang-arrow {
+    /* Colors are now primarily managed by JS for 100% stability */
+    transition: color 0.2s, background 0.2s;
+}
+
+/* Scrolled state: dark text on white bg */
+#nav.navbar.scrolled .lang-btn {
+    background: rgba(0,0,0,0.06) !important;
+    border: 1px solid rgba(0,0,0,0.15) !important;
+}
+
+#nav.navbar.scrolled .lang-btn .lang-arrow {
+    opacity: 0.9;
+}
+
+#nav.navbar.active .lang-btn .lang-arrow {
+    color: white !important;
+}
+
+.scrolled .lang-btn:hover {
+    background: rgba(0,0,0,0.12);
+}
+#nav .container {
+    width: 100% !important;
+    padding: 0 20px;
+    margin: auto;
+}
+
+#nav div {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#nav div ul {
+    display: flex;
+    justify-content: space-between;
+    width: 70% !important;
+    align-items: center;
+    list-style: none;
+}
+
+.navbar div a {
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    font-size: 24px !important;
+    font-weight: 800;
+    letter-spacing: -0.5px;
+    transition: 0.3s;
+    color: white;
+}
+
+.navbar-logo-img {
+    width: 38px;
+    height: 38px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-right: 12px;
+    border: 1.5px solid #e6af2e;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.logo-mad {
+    color: #e6af2e;
+    background: rgba(230, 175, 46, 0.15);
+    padding: 2px 8px;
+    border-radius: 6px;
+    margin-right: 2px;
+}
+
+.scrolled .logo {
+    color: black !important;
+}
+
+.scrolled .logo-mad {
+    background: rgba(0, 0, 0, 0.05);
+}
+
+#nav div ul li a:hover {
+    color: rgb(199, 193, 193);
+}
+
+#nav div ul li a.active {
+    border-bottom: 3px solid white;
+    padding-bottom: 3px;
+}
+
+.menu-toggle svg {
+    display: none;
+}
+
+.scrolled:not(.active) .menu-toggle svg {
+    color: black !important;
+}
+
+.scrolled {
+    background-color: white;
+    color: black !important;
+    padding: 25px 0;
+    width: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+}
+
+.scrolled div a {
+    color: black;
+}
+
+.scrolled#nav div ul li a.active {
+    border-bottom: 3px solid black;
+}
+
+/* For tablet & Mobile */
+@media screen and (max-width: 992px) {
+    .navbar {
+        padding: 15px 0;
+        background-color: rgba(26, 26, 46, 0.95);
+        backdrop-filter: blur(10px);
+    }
+    
+    .navbar.active {
+        z-index: 3000 !important;
+    }
+
+    .scrolled.navbar {
+        background-color: rgba(255, 255, 255, 0.98);
+        padding: 12px 0;
+    }
+
+    #nav .container {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 0 15px;
+    }
+    
+    .logo {
+        font-size: 20px !important;
+        z-index: 1001;
+        transition: opacity 0.3s;
+    }
+
+    /* Hide logo slightly when menu is active for better focus */
+    .navbar.active .logo {
+        opacity: 0.2;
+    }
+
+    .navbar-logo-img {
+        width: 32px;
+        height: 32px;
+        margin-right: 8px;
+    }
+
+    /* Show the hamburger menu icon specifically in tablet/mobile view */
+    .menu-toggle {
+        display: flex !important;
+        align-items: center;
+        gap: 15px;
+        z-index: 2005 !important; /* Ensure it is top-most */
+        cursor: pointer;
+    }
+
+    .menu-toggle svg {
+        display: block !important;
+        font-size: 26px !important;
+        color: white; 
+        transition: 0.3s;
+    }
+
+    .scrolled:not(.active) .menu-toggle svg {
+        color: #1a1a2e !important;
+    }
+
+    .navbar.active .menu-toggle {
+        display: none !important; /* Hide burger when drawer is open */
+    }
+
+    #nav ul {
+        display: none; 
+        flex-direction: column;
+        position: fixed;
+        top: 0;
+        right: -100%;
+        width: 50% !important; /* Force 50% width as requested */
+        max-width: 320px; /* Don't exceed this on larger devices */
+        height: 100vh;
+        background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+        padding: 100px 15px 40px;
+        transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        z-index: 2000 !important;
+        box-shadow: -10px 0 30px rgba(0,0,0,0.5);
+        margin: 0 !important;
+        overflow-y: auto;
+        visibility: hidden !important;
+    }
+
+    #nav.active ul {
+        display: flex;
+        right: 0;
+        visibility: visible !important;
+    }
+
+    .drawer-close-btn {
+        position: absolute !important;
+        top: 20px !important;
+        left: 20px !important;
+        width: 40px !important;
+        height: 40px !important;
+        cursor: pointer;
+        z-index: 2200 !important;
+        display: flex !important;
+        align-items: center;
+        justify-content: center;
+        background: rgba(255, 255, 255, 0.1) !important;
+        border: 1px solid rgba(255, 255, 255, 0.2) !important;
+        border-radius: 10px;
+        margin: 0 !important;
+    }
+
+    .drawer-close-btn svg {
+        color: white !important;
+        font-size: 22px !important;
+    }
+
+    .menu-overlay {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100vw;
+        height: 100vh;
+        background: rgba(0, 0, 0, 0.3);
+        z-index: 1040;
+        cursor: pointer;
+    }
+
+    #nav ul li {
+        width: 100%;
+        text-align: center;
+        margin: 15px 0;
+        opacity: 0;
+        transform: translateY(20px);
+        transition: 0.4s 0.2s;
+    }
+
+    #nav.active ul li {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+    #nav ul li a {
+        font-size: 20px;
+        font-weight: 600;
+        color: white;
+        padding: 10px 20px;
+        display: block;
+        border-radius: 12px;
+        transition: 0.3s;
+    }
+
+    #nav ul li a:hover {
+        background: rgba(230, 175, 46, 0.1);
+        color: #e6af2e;
+    }
+
+    #nav ul li a.active {
+        border-bottom: none;
+        color: #e6af2e;
+        background: rgba(230, 175, 46, 0.1);
+    }
+
+    /* Center icons below the links in mobile menu */
+    .mainIcons {
+        flex-direction: row;
+        justify-content: center;
+        gap: 30px;
+        margin-top: 20px;
+        width: 100%;
+        font-size: 24px;
+    }
+
+    .profile-icon-wrapper {
+        display: flex;
+        justify-content: center;
+        width: 100%;
+        margin-top: 25px;
+    }
+
+    .nav-badge {
+        top: -8px;
+        right: -10px;
+        min-width: 18px;
+        height: 18px;
+        font-size: 11px;
+    }
+
+    /* Fixed Lang Switcher in Mobile Menu */
+    .lang-switcher {
+        order: -1; /* Move to top of mobile list */
+        margin-bottom: 25px !important;
+        display: flex !important;
+        justify-content: center !important;
+        width: 100% !important;
+    }
+
+    .lang-switcher .lang-btn {
+        width: fit-content !important;
+        min-width: 70px;
+        justify-content: center;
+    }
+
+    .lang-dropdown {
+        top: auto;
+        bottom: 100%;
+        left: 50%;
+        transform: translate(-50%, -10px);
+    }
+
+    /* If menu is active (mobile), force white background and text */
+    #nav.navbar.active .lang-btn {
+        background: rgba(255, 255, 255, 0.1) !important;
+        border: 1px solid rgba(255, 255, 255, 0.2) !important;
+        color: white !important;
+    }
+
+    #nav.navbar.active .lang-btn .lang-arrow {
+        color: white !important;
+    }
+
+    /* Reset mobile specific icon states to avoid 'fake selected' look */
+    .mainIcons a {
+        background: none !important;
+        border: none !important;
+        color: white !important;
+        padding: 0 !important;
+    }
+
+    .mainIcons a:hover {
+        color: #e6af2e !important;
+    }
+}
+
+
+/* For desktop */
+@media screen and (min-width: 993px) {
+    #nav ul {
+        display: flex !important;
+        position: static !important;
+        width: auto !important;
+        height: auto !important;
+        background: none !important;
+        padding: 0 !important;
+        box-shadow: none !important;
+        flex-direction: row !important;
+        right: auto !important;
+        opacity: 1 !important;
+        transform: none !important;
+    }
+
+    .navbar .menu-toggle,
+    .drawer-close-btn {
+        display: none !important;
+    }
+
+    #nav div ul {
+        display: flex;
+        justify-content: space-between;
+        width: 60%;
+        list-style: none;
+    }
+
+    #nav div ul li a:hover {
+        color: rgb(199, 193, 193);
+    }
+
+    #nav div ul li a.active {
+        border-bottom: 3px solid white;
+        padding-bottom: 3px;
+    }
+}
+
+/* ===== Profile Avatar & Dropdown ===== */
+.profile-icon-wrapper {
+    position: relative;
+}
+
+#nav .user-avatar-btn {
+    width: 36px !important;
+    height: 36px !important;
+    min-width: 36px !important;
+    min-height: 36px !important;
+    border-radius: 50% !important;
+    background: linear-gradient(135deg, #e6af2e, #f0c040) !important;
+    color: #1a1a2e !important;
+    font-size: 13px !important;
+    font-weight: 800 !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    line-height: 0 !important; /* Forces vertical reset */
+    text-align: center !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    letter-spacing: 0 !important;
+    text-indent: 0 !important;
+    cursor: pointer;
+    box-shadow: 0 2px 10px rgba(230,175,46,0.5);
+    transition: transform 0.2s;
+    user-select: none;
+    overflow: hidden;
+    position: relative;
+    border: none !important;
+}
+
+#nav .user-avatar-btn span,
+#nav .user-avatar-btn {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+}
+
+.user-avatar-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.user-avatar-btn:hover {
+    transform: scale(1.1);
+}
+
+.profile-dropdown {
+    position: absolute;
+    top: 50px;
+    right: 0;
+    background: #1a1a2e;
+    border: 1px solid rgba(255,255,255,0.15);
+    border-radius: 14px;
+    min-width: 200px;
+    padding: 10px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+    z-index: 100;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    animation: fadeDown 0.2s ease;
+}
+
+@keyframes fadeDown {
+    from { opacity: 0; transform: translateY(-8px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.profile-dropdown-info {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 12px;
+    padding: 15px 10px;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+    margin-bottom: 8px;
+}
+
+.dropdown-avatar {
+    width: 60px !important;
+    height: 60px !important;
+    border-radius: 50% !important;
+    background: linear-gradient(135deg, #e6af2e, #f0c040) !important;
+    color: #1a1a2e !important;
+    font-weight: 800 !important;
+    font-size: 20px !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    line-height: 0 !important;
+    text-align: center !important;
+    letter-spacing: 0 !important;
+    text-indent: 0 !important;
+    white-space: nowrap !important;
+    padding: 0 !important;
+    flex-shrink: 0;
+    overflow: hidden;
+    border: 2px solid #e6af2e !important;
+}
+
+.profile-dropdown-info strong {
+    display: block;
+    color: white;
+    font-size: 16px;
+    margin-top: 5px;
+}
+
+.profile-dropdown-info small {
+    color: rgba(255,255,255,0.6);
+    font-size: 13px;
+    display: block;
+}
+
+.profile-dropdown button {
+    background: rgba(255,255,255,0.05);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    padding: 10px 14px;
+    text-align: center;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background 0.2s;
+    width: 100%;
+}
+
+.profile-dropdown button:hover {
+    background: rgba(255,255,255,0.12);
+}
+
+.profile-dropdown .logout-btn {
+    color: #ff6b7a;
+}
+
+.profile-dropdown .logout-btn:hover {
+    background: rgba(255,80,80,0.15);
+}

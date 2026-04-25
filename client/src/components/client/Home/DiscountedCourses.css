@@ -1,0 +1,266 @@
+.discount-section {
+  padding: 80px 0;
+  background-color: #f0f4f8; /* Soft distinct background */
+  overflow: hidden;
+}
+
+.discount-container {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.discount-info {
+  flex: 0 0 30%;
+  padding-right: 20px;
+}
+
+.discount-badge {
+  display: inline-block;
+  background-color: #e74c3c;
+  color: white;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.discount-title {
+  font-size: 36px;
+  color: #1a1a2e;
+  font-weight: 800;
+  margin-bottom: 20px;
+  line-height: 1.2;
+}
+
+.discount-desc {
+  font-size: 16px;
+  color: #555;
+  line-height: 1.6;
+  margin-bottom: 30px;
+}
+
+.discount-nav-buttons {
+  display: flex;
+  gap: 12px;
+}
+
+.discount-nav-btn {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  border: none;
+  background-color: #1a1a2e;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  font-size: 16px;
+  transition: all 0.3s ease;
+}
+
+.discount-nav-btn:hover {
+  background-color: #e74c3c;
+  transform: scale(1.05);
+}
+
+.discount-slider-wrapper {
+  flex: 1;
+  min-width: 0; /* Important for flex child to allow scrolling inside */
+}
+
+.discount-slider {
+  display: flex;
+  gap: 24px;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  scroll-snap-type: x mandatory;
+  padding-bottom: 20px; /* Space for scrollbar */
+}
+
+/* Hide scrollbar for cleaner look */
+.discount-slider::-webkit-scrollbar {
+  height: 8px;
+}
+.discount-slider::-webkit-scrollbar-track {
+  background: #e1e8ed;
+  border-radius: 4px;
+}
+.discount-slider::-webkit-scrollbar-thumb {
+  background: #b0bec5;
+  border-radius: 4px;
+}
+.discount-slider::-webkit-scrollbar-thumb:hover {
+  background: #90a4ae;
+}
+
+.discount-card {
+  flex: 0 0 300px;
+  background: white;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  scroll-snap-align: start;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+}
+
+.discount-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 40px rgba(0,0,0,0.1);
+}
+
+.dc-img-wrapper {
+  position: relative;
+  height: 180px;
+  width: 100%;
+  overflow: hidden;
+}
+
+.dc-img-wrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.discount-card:hover .dc-img-wrapper img {
+  transform: scale(1.1);
+}
+
+.dc-price-badge {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  background: #e74c3c;
+  color: white;
+  padding: 6px 12px;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  z-index: 2;
+  box-shadow: 0 4px 10px rgba(231, 76, 60, 0.3);
+}
+
+.dc-old-price {
+  font-size: 12px;
+  text-decoration: line-through;
+  opacity: 0.8;
+  line-height: 1;
+}
+
+.dc-new-price {
+  font-size: 18px;
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.dc-body {
+  padding: 20px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.dc-stats {
+  display: flex;
+  gap: 15px;
+  font-size: 12px;
+  color: #7f8c8d;
+  margin-bottom: 12px;
+}
+
+.dc-stats span {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.dc-title {
+  font-size: 18px;
+  color: #1a1a2e;
+  font-weight: 700;
+  margin-bottom: 8px;
+  line-height: 1.4;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.dc-instructor {
+  font-size: 13px;
+  color: #e67e22;
+  font-weight: 600;
+  margin-bottom: auto; /* pushes footer down */
+  padding-bottom: 15px;
+}
+
+.dc-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-top: 1px solid #f0f0f0;
+  padding-top: 15px;
+}
+
+.dc-rating {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 14px;
+  font-weight: 700;
+  color: #333;
+}
+
+.dc-reviews {
+  font-size: 12px;
+  color: #999;
+  font-weight: normal;
+}
+
+.dc-view-btn {
+  background: transparent;
+  border: none;
+  color: #007bff;
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+  transition: color 0.2s;
+}
+
+.dc-view-btn:hover {
+  text-decoration: underline;
+}
+
+@media screen and (max-width: 992px) {
+  .discount-container {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .discount-info {
+    width: 100%;
+    padding-right: 0;
+    margin-bottom: 30px;
+  }
+  .discount-slider-wrapper {
+    width: 100%;
+  }
+}
+
+@media screen and (max-width: 576px) {
+  .discount-title {
+    font-size: 28px;
+  }
+  .discount-card {
+    flex: 0 0 260px;
+  }
+}

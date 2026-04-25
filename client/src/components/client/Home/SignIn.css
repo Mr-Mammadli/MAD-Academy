@@ -1,0 +1,434 @@
+#sign{
+    background: url('https://preview.colorlib.com/theme/oneschool/images/hero_1.jpg') center/cover;
+    min-height: 100vh;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    padding: 80px 0; /* Add base padding for fixed header */
+}
+   
+#sign .container{
+    min-height: 100vh;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+    z-index: 1;
+}
+#sign:before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: #343a40;
+    opacity: .9;
+    z-index: 0;
+}
+#signArticle{
+    z-index: 3;
+    color: white;
+    width: 40%;
+
+
+
+}
+#signArticle h2{
+    letter-spacing: 2px;
+    opacity: 0;
+    animation: fadeIn 3s ease-in-out forwards;
+    font-size: 40px;
+}
+#signArticle p{
+    padding: 15px 0;
+    letter-spacing: 1.5px;
+    word-spacing: 4px;
+    font-size: 30px;
+    opacity: 0;
+    animation: fadeIn 4s ease-in-out forwards;
+}
+@keyframes fadeIn {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }}
+
+#signForm{
+    z-index: 1;
+    width: 500px;
+    background-color: white;
+    padding: 10px;
+    border-radius: 20px;
+}
+#signForm form{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+}
+#signForm h3{
+
+    color: black;
+    font-size: 30px;
+    padding: 10px 40px;
+}
+#signForm p{
+    padding: 5px 0;
+    text-align: center;
+}
+
+/* Target only top-level inputs and the password wrapper specifically */
+#signForm form > input, 
+#signForm form .signin-password-wrapper {
+    outline: none;
+    width: 85% !important;
+    border-radius: 10px;
+    margin: 10px auto !important;
+    padding: 10px;
+    border: 1.5px solid #eee !important;
+    background-color: #fff !important;
+    box-sizing: border-box;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05) !important;
+    display: block;
+    transition: all 0.3s ease;
+}
+
+#signForm form > input:focus,
+#signForm form .signin-password-wrapper:focus-within {
+    border-color: #7971EA !important;
+    box-shadow: 0 0 0 4px rgba(121, 113, 234, 0.15) !important;
+    background-color: #fff !important;
+}
+
+#signForm form > button {
+    outline: none;
+    width: 85% !important;
+    border-radius: 10px;
+    margin: 10px auto !important;
+    padding: 12px;
+    border: none;
+    box-sizing: border-box;
+    display: block;
+    background-color: #7971EA;
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+#signForm form button:hover{
+    background-color: rgb(1, 98, 1);
+    color: rgb(239, 239, 239);
+    cursor: pointer;
+}
+
+.forgot-password {
+    align-self: flex-end; /* Align the inline element to the right */
+    width: auto;
+    margin: 5px 40px 15px 0;
+    color: #7971EA;
+    font-size: 14px;
+    text-decoration: none;
+    display: inline-block;
+    transition: color 0.2s;
+}
+
+.forgot-password:hover {
+    color: #5b54c7;
+    text-decoration: underline;
+}
+/* For tablet */
+@media screen and (max-width: 768px) {
+    #sign {
+        padding: 100px 0 60px;
+    }
+
+    #signForm form > input, 
+    #signForm form .signin-password-wrapper {
+        width: 85% !important;
+        margin: 12px auto !important;
+        box-sizing: border-box !important;
+        display: block;
+    }
+
+    #signForm form > button {
+        width: 85% !important;
+        margin: 12px auto !important;
+        display: block;
+    }
+
+    .signin-password-wrapper {
+        padding: 0 !important;
+    }
+    
+    .signin-password-wrapper input {
+        width: 100% !important;
+        margin: 0 !important;
+    }
+    
+    #sign .container {
+        flex-direction: column;
+        justify-content: flex-start;
+        text-align: center;
+        min-height: auto;
+    }
+
+    #signArticle,
+    #signForm {
+        width: 90%;
+        padding: 10px;
+        margin: 0 auto;
+    }
+
+    #signForm h3 {
+        font-size: 24px;
+    }
+
+    #signArticle h2 {
+        font-size: 28px;
+        margin-bottom: 10px;
+    }
+    
+    #signArticle p {
+        font-size: 18px;
+        padding: 10px 0;
+    }
+
+    #signForm {
+        margin-top: 30px; 
+    }
+}
+
+/* For mobile */
+@media screen and (max-width: 480px) {
+    #sign{
+        min-height: 100vh;
+        height: auto;
+        padding: 110px 0 50px;
+    }
+
+    #sign .container {
+        min-height: auto;
+    }
+
+    #signArticle h2 {
+        font-size: 24px;
+        margin-top: 0;
+    }
+    
+    #signArticle p {
+        font-size: 16px;
+        margin-bottom: 5px;
+    }
+
+    #signForm {
+        width: 95%;
+        margin-top: 15px;
+    }
+
+    #signForm h3 {
+        font-size: 22px;
+        padding: 15px 10px;
+    }
+
+    #signForm form > input, 
+    #signForm form .signin-password-wrapper {
+        width: 85% !important;
+        margin: 10px auto !important;
+        box-sizing: border-box !important;
+        display: block;
+    }
+
+    #signForm form > button {
+        width: 85% !important;
+        margin: 10px auto !important;
+        display: block;
+    }
+
+    .signin-password-wrapper {
+        padding: 0 !important;
+    }
+
+    .signin-password-wrapper input {
+        width: 100% !important;
+        margin: 0 !important;
+    }
+}
+
+
+/* ===== FORGOT PASSWORD MODAL ===== */
+.forgot-modal-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.6);
+    backdrop-filter: blur(4px);
+    z-index: 9999;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    animation: fadeIn 0.2s ease;
+}
+
+.forgot-modal {
+    background: white;
+    border-radius: 20px;
+    padding: 40px 35px;
+    width: 420px;
+    max-width: 95vw;
+    position: relative;
+    box-shadow: 0 25px 60px rgba(0,0,0,0.25);
+    animation: slideUp 0.3s ease;
+    text-align: center;
+}
+
+@keyframes slideUp {
+    from { transform: translateY(30px); opacity: 0; }
+    to   { transform: translateY(0);    opacity: 1; }
+}
+
+.forgot-modal-close {
+    position: absolute;
+    top: 15px;
+    right: 18px;
+    background: none;
+    border: none;
+    font-size: 26px;
+    color: #888;
+    cursor: pointer;
+    line-height: 1;
+    padding: 0;
+    box-shadow: none;
+    width: auto;
+    margin: 0;
+}
+.forgot-modal-close:hover { color: #333; background: none; }
+
+.forgot-modal-icon {
+    font-size: 48px;
+    margin-bottom: 10px;
+}
+
+.forgot-modal h2 {
+    font-size: 24px;
+    font-weight: 800;
+    color: #1a1a2e;
+    margin-bottom: 8px;
+}
+
+.forgot-modal-desc {
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 20px;
+    padding: 0;
+}
+
+.forgot-modal-form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    align-items: center;
+}
+
+.forgot-modal-form input {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1.5px solid #ddd;
+    border-radius: 10px;
+    outline: none;
+    font-size: 14px;
+    transition: border-color 0.2s;
+    box-shadow: none;
+    margin: 0;
+}
+.forgot-modal-form input:focus {
+    border-color: #7971EA;
+}
+
+.forgot-modal-form button {
+    width: 100%;
+    padding: 13px;
+    background: #7971EA;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.3s;
+    margin: 0;
+    box-shadow: none;
+}
+.forgot-modal-form button:hover:not(:disabled) {
+    background: #5b54c7;
+}
+.forgot-modal-form button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.forgot-modal-error {
+    color: #e74c3c;
+    font-size: 13px;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+/* Password Toggle Styles */
+.signin-password-wrapper {
+    position: relative;
+    padding: 0 !important;
+    box-shadow: none !important;
+    background: transparent !important;
+    display: flex !important;
+    align-items: center !important;
+}
+
+.signin-password-wrapper input {
+    width: 100% !important;
+    margin: 0 !important;
+    padding: 10px !important; 
+    box-sizing: border-box !important;
+    border-radius: 10px !important;
+    border: none !important;
+    box-shadow: none !important;
+    background: transparent !important;
+    display: block !important;
+}
+
+.signin-eye-btn {
+    position: absolute !important;
+    right: 15px !important;
+    top: 50% !important;
+    transform: translateY(-50%) !important;
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+    width: 30px !important;
+    height: 30px !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    color: #7971EA !important; /* Theme color for better visibility */
+    cursor: pointer !important;
+    z-index: 99 !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    font-size: 20px !important;
+    min-width: unset !important;
+}
+
+.signin-eye-btn:hover {
+    color: #7971EA;
+}
+
+.reset-password-wrapper {
+    width: 100% !important;
+    margin: 0 !important;
+}
+

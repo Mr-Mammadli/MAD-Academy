@@ -1,0 +1,69 @@
+.programs-section-title {
+    text-align: center;
+    font-size: 36px;
+    margin-top: 50px;
+    color: #1a1a2e;
+    font-weight: 800;
+}
+.programs-filters {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    margin-top: 30px;
+    padding: 15px 20px;
+    background: #f8f9fa;
+    border-radius: 12px;
+}
+#programsCards{
+    padding: 30px 0 100px;
+    display: flex;
+    justify-content: flex-start;
+    flex-wrap: wrap;
+    gap: 3.33%;
+}
+#eachProgramCard{
+    margin-top: 20px;
+    width: 30%;
+    border: 1px solid rgb(213, 213, 213);
+    overflow: hidden;
+    border-radius: 20px;
+}
+#eachProgramCard img{
+    width: 100%;
+    height: 200px;
+}
+#programCardBody{
+    padding: 10px ;
+}
+#programCardBody p{
+    padding: 10px 0;
+}
+#programCardBody a{
+    text-decoration: none;
+    color: #615DC2;
+}
+@media (max-width: 1024px) {
+    #eachProgramCard{
+        width: 45% !important;
+        border: 1px solid rgb(213, 213, 213);
+        overflow: hidden;
+        border-radius: 20px;
+    }
+}
+
+
+@media screen and (max-width: 750px) {
+  
+    #eachProgramCard{
+        width: 90% !important;
+        border: 1px solid rgb(213, 213, 213);
+        overflow: hidden;
+        border-radius: 20px;
+    }
+    #programsCards{
+        padding: 100px 0;
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+}

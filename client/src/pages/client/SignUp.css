@@ -1,0 +1,209 @@
+.signup-container form {
+    width: 100%;
+    max-width: 450px;
+    margin: 0 auto;
+    padding: 30px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+}
+  .signup-container{
+    background: url('https://static.vecteezy.com/system/resources/previews/020/872/647/large_2x/old-black-background-grunge-texture-dark-wallpaper-blackboard-chalkboard-room-wall-free-photo.jpg') center/cover;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 80px 20px;
+    box-sizing: border-box;
+  }
+  
+  form h2 {
+    text-align: center;
+    margin-bottom: 20px;
+  }
+  
+  .form-group {
+    margin-bottom: 18px;
+  }
+  
+  form input {
+    width: 100%;
+    padding: 12px;
+    margin-top: 0;
+    border: 1.5px solid #eee;
+    border-radius: 6px;
+    box-sizing: border-box;
+    font-size: 15px;
+    outline: none;
+    transition: border-color 0.2s;
+  }
+  
+  form input:focus {
+    border-color: #007bff;
+  }
+  
+  .error-message {
+    color: #e74c3c;
+    font-size: 13px;
+    margin-top: 4px;
+    font-weight: 600;
+}
+
+/* Password Toggle Styles */
+.password-input-wrapper {
+    position: relative;
+    width: 100%;
+    margin-top: 0;
+}
+
+.password-input-wrapper input {
+    width: 100% !important;
+    padding-right: 48px !important;
+    margin-top: 0 !important; /* Remove margin from interior input */
+}
+
+.toggle-password-btn {
+    position: absolute !important;
+    right: 0 !important;
+    top: 50% !important;
+    transform: translateY(-50%) !important;
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+    color: #999 !important;
+    cursor: pointer !important;
+    z-index: 10 !important;
+    padding: 0 !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: 42px !important;
+    height: 100% !important;
+    margin: 0 !important;
+    transition: color 0.2s !important;
+    font-size: 18px !important;
+}
+
+.toggle-password-btn:hover {
+    color: #007bff !important;
+    background: transparent !important;
+}
+  
+  #signBtn {
+    width: 100% !important;
+    padding: 14px;
+    background: linear-gradient(135deg, #007bff, #0056b3);
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    margin: 20px 0 0 0; 
+    transition: all 0.3s;
+    box-shadow: 0 4px 15px rgba(0, 123, 255, 0.3);
+    box-sizing: border-box;
+    display: block;
+  }
+  
+  #signBtn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(0, 123, 255, 0.4);
+    background: linear-gradient(135deg, #0088ff, #0066cc);
+  }
+
+  #signBtn:disabled {
+    background: #ccc;
+    box-shadow: none;
+    cursor: not-allowed;
+    transform: none;
+  }
+
+  /* Phone input with country selector styles */
+  .phone-input-wrapper {
+    display: flex;
+    gap: 0;
+    margin-top: 0;
+    border: 1.5px solid #eee;
+    border-radius: 6px;
+    align-items: center;
+    background: #fff;
+    transition: border-color 0.2s;
+    overflow: hidden;
+  }
+  
+  .phone-input-wrapper:focus-within {
+    border-color: #007bff;
+  }
+  
+  .country-selector select {
+    background: #f8f9fa;
+    border: none;
+    border-right: 1.5px solid #eee;
+    padding: 12px 10px;
+    font-size: 15px;
+    cursor: pointer;
+    outline: none;
+    color: #333;
+    display: flex;
+    align-items: center;
+  }
+  
+  .phone-input-wrapper input {
+    border: none !important;
+    margin-top: 0 !important;
+    padding: 12px !important;
+    border-radius: 0 !important;
+    flex: 1;
+  }
+  
+  .profile-upload {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 25px;
+    align-items: center;
+  }
+  
+  .profile-upload-label {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    cursor: pointer;
+    gap: 10px;
+  }
+  
+  .profile-preview {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #007bff;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  }
+  
+  .profile-placeholder {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    background: #f4f6f9;
+    border: 2px dashed #007bff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 40px;
+    transition: all 0.3s;
+  }
+  
+  .profile-placeholder:hover {
+    background: #e9ecef;
+    transform: scale(1.05);
+  }
+  
+  .profile-upload-label span {
+    font-size: 14px;
+    color: #007bff;
+    font-weight: 600;
+  }

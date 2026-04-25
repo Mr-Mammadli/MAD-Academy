@@ -1,0 +1,225 @@
+#adminProfilePage {
+    min-height: 100vh;
+    background: #f4f6f9;
+    padding-top: 80px;
+    padding-bottom: 60px;
+}
+
+.admin-profile-hero {
+    text-align: center;
+    padding: 40px 20px 30px;
+    background: linear-gradient(135deg, #1a1a2e 0%, #0f3460 100%);
+    color: white;
+    margin-bottom: 0;
+}
+
+.admin-profile-avatar-large {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #e6af2e, #f0c040);
+    color: #1a1a2e;
+    font-size: 34px;
+    font-weight: 800;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 16px;
+    box-shadow: 0 4px 20px rgba(230,175,46,0.4);
+}
+
+.admin-profile-hero h1 {
+    font-size: 26px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.role-badge {
+    background: rgba(230,175,46,0.2);
+    border: 1px solid rgba(230,175,46,0.4);
+    color: #f0c040;
+    padding: 4px 14px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 600;
+    display: inline-block;
+    margin-bottom: 8px;
+}
+
+.admin-profile-hero p {
+    color: rgba(255,255,255,0.6);
+    font-size: 14px;
+    margin-top: 6px;
+}
+
+.admin-profile-card {
+    max-width: 550px;
+    margin: 30px auto;
+    background: white;
+    border-radius: 20px;
+    padding: 36px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+}
+
+.admin-success-msg {
+    background: #d4edda;
+    border: 1px solid #c3e6cb;
+    color: #155724;
+    padding: 12px 20px;
+    border-radius: 10px;
+    margin-bottom: 24px;
+    font-weight: 600;
+    text-align: center;
+}
+
+.admin-profile-fields {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    margin-bottom: 28px;
+}
+
+.admin-field-group label {
+    color: #888;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    display: block;
+    margin-bottom: 5px;
+}
+
+.admin-field-group p {
+    color: #333;
+    font-size: 16px;
+    font-weight: 500;
+    padding: 10px 0;
+    border-bottom: 1px solid #eee;
+    margin: 0;
+}
+
+.admin-field-group input {
+    width: 100%;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 11px 14px;
+    font-size: 15px;
+    outline: none;
+    transition: border-color 0.25s;
+    box-sizing: border-box;
+    color: #333;
+}
+
+.admin-field-group input:focus {
+    border-color: #0f3460;
+}
+
+.admin-profile-actions {
+    display: flex;
+    gap: 12px;
+}
+
+.admin-btn-edit, .admin-btn-save, .admin-btn-cancel {
+    padding: 12px 28px;
+    border: none;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.25s;
+}
+
+.admin-btn-edit {
+    background: #0f3460;
+    color: white;
+    flex: 1;
+}
+
+.admin-btn-edit:hover { background: #1a4a7e; }
+
+.admin-btn-save {
+    background: #28a745;
+    color: white;
+    flex: 1;
+}
+
+.admin-btn-save:hover { background: #218838; }
+.admin-btn-save:disabled { opacity: 0.6; cursor: not-allowed; }
+
+.admin-btn-cancel {
+    background: #fff5f5;
+    color: #dc3545;
+    border: 1px solid #ffc1c1;
+}
+
+.admin-btn-cancel:hover { 
+    background: #dc3545; 
+    color: white;
+    border-color: #dc3545;
+}
+
+.admin-profile-loading {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    font-size: 18px;
+    color: #555;
+}
+
+@media (max-width: 480px) {
+    .admin-profile-card {
+        padding: 24px;
+        margin: 20px 10px;
+    }
+
+    .admin-profile-actions {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .admin-profile-actions button {
+        width: 100%;
+        flex: none;
+    }
+}
+
+.password-input-wrapper {
+    position: relative;
+    width: 100%;
+    display: flex;
+    align-items: center;
+}
+
+.password-input-wrapper input {
+    width: 100% !important;
+    padding-right: 48px !important;
+    box-sizing: border-box;
+}
+
+.password-input-wrapper .toggle-password-btn {
+    position: absolute !important;
+    right: 0 !important;
+    top: 50% !important;
+    transform: translateY(-50%) !important;
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    width: 42px !important;
+    height: 100% !important;
+    min-width: unset !important;
+    max-width: unset !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    color: #999 !important;
+    font-size: 18px !important;
+    z-index: 10 !important;
+    transition: color 0.2s !important;
+}
+
+.password-input-wrapper .toggle-password-btn:hover {
+    color: #0f3460 !important;
+    background: transparent !important;
+}

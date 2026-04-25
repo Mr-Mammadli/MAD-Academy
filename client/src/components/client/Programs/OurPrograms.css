@@ -1,0 +1,47 @@
+#programs {
+    background: url('https://preview.colorlib.com/theme/oneschool/images/hero_1.jpg') center/cover;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#programs h1 {
+    position: relative;
+    color: #fff;
+    text-align: center;
+    font-size: 50px;
+    margin-bottom: 20px;
+    z-index: 1;
+}
+
+.programs-header-content {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    max-width: 800px;
+    padding: 0 20px;
+}
+
+.programs-header-desc {
+    color: rgba(255, 255, 255, 0.85);
+    font-size: 20px;
+    text-align: center;
+    line-height: 1.6;
+    font-weight: 400;
+}
+
+#programs:before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    background-color: #343a40;
+    /* Adjust the color and opacity as needed */
+    opacity: .9;
+    z-index: 0;
+}

@@ -1,0 +1,48 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", "Manrope", sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.container {
+  max-width: 85%;
+  margin: auto;
+  transition: max-width 0.3s ease;
+}
+
+/* For larger tablets and small laptops */
+@media screen and (max-width: 1024px) {
+  .container {
+    max-width: 90%;
+  }
+}
+
+/* For tablets */
+@media screen and (max-width: 768px) {
+  .container {
+    max-width: 92%;
+  }
+}
+
+/* For mobile */
+@media screen and (max-width: 480px) {
+  .container {
+    max-width: 94%;
+  }
+}
+
+/* Common Utility Classes */
+.img-fluid {
+  max-width: 100%;
+  height: auto;
+}
+
+.text-center { text-align: center; }
+.w-100 { width: 100%; }

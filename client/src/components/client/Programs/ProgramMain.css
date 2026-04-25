@@ -1,0 +1,136 @@
+.programMainArticle{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding-top: 50px 0;
+}
+.programMainArticle h2{
+    padding: 20px 0;
+    font-size: 40px;
+}
+.programMainArticle p{
+    font-size: 20px;
+    text-align: center;
+    width: 60%;
+    color: #808080;
+
+}
+.programFirst {
+    margin-top: 100px;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+
+}
+.programMainFirstImg{
+    width: 60%;
+    
+}
+.programMainFirstImg img{
+    width: 100%;
+}
+.programFirstIcon{
+        padding: 20px;
+}
+.programIcon1{
+    display: flex;
+    padding: 10px 0;
+}
+.programIcon2{
+    display: flex;
+}
+.proramMainFirstArticle{
+    width: 40%;
+    padding:50px 0;
+    margin-left: 20px;
+
+}
+.proramMainFirstArticle h3{
+    font-size: 35px;
+    padding: 20px;
+}
+.proramMainFirstArticle p{
+    font-size: 20px;
+    padding: 0 20px;
+    color: #808080;
+}
+.programIcon1 span{
+    background-color: #615dc2;
+    border-radius: 50%;
+    padding: 5px;
+    color: white;
+    width: 45px;
+    height: 45px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-right: 10px;
+    
+}.programIcon2 span{
+    background-color: #615dc2;
+    border-radius: 50%;
+    padding: 5px;
+    color: white;
+    width: 45px;
+    height: 45px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-right: 10px;
+    
+}
+.programIcon2, #programIcon1{
+    display: flex;
+    align-items: center;
+}
+@media (max-width: 1024px) {
+    .programFirst {
+        margin-top: 20px;
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+    
+    }
+    .programFirst h2{
+        font-size: 20px;
+    }
+    .programFirstIcon{
+        padding:20px 0;
+}
+   
+}
+
+
+
+@media screen and (max-width: 750px) {
+  
+    .programFirst {
+        margin-top: 20px;
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+    
+    }
+    .proramMainFirstArticle{
+        width: 70%;
+        padding:50px 0;
+        margin-left: 20px;
+    
+    }
+    .programMainArticle{
+        width: 90%;
+    }
+    .proramMainFirstArticle h2{
+        font-size: 25px;
+    }
+    .proramMainFirstArticle p{
+        font-size: 18px;
+    }
+    .programFirstIcon{
+        padding:20px 0;
+}
+}

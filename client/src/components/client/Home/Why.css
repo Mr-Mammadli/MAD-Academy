@@ -1,0 +1,118 @@
+.why-section {
+    padding: 80px 0;
+    background-color: #ffffff;
+}
+
+.why-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.why-header {
+    text-align: center;
+    max-width: 900px;
+    margin: 0 auto 60px;
+}
+
+.why-subtitle {
+    color: #e74c3c;
+    font-size: 18px;
+    font-weight: 600;
+    text-transform: uppercase;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.why-title {
+    color: #0b1c3a;
+    font-size: 42px;
+    font-weight: 800;
+    margin-bottom: 20px;
+}
+
+.why-desc {
+    color: #555;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.why-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(3, auto);
+    gap: 40px;
+    row-gap: 50px;
+}
+
+.why-card {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.why-icon-wrap {
+    width: 110px;
+    height: 110px;
+    border-radius: 50%;
+    background-color: #3b5998;
+    color: white;
+    font-size: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-shrink: 0;
+    box-shadow: 0 10px 30px rgba(59, 89, 152, 0.3);
+    border: 5px solid #e1e8f0;
+}
+
+.why-content {
+    flex: 1;
+}
+
+.why-content h3 {
+    color: #0b1c3a;
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.why-content p {
+    color: #555;
+    font-size: 15px;
+    line-height: 1.5;
+    font-weight: 500;
+}
+
+@media screen and (max-width: 992px) {
+    .why-title {
+        font-size: 36px;
+    }
+    .why-grid {
+        gap: 30px;
+        row-gap: 40px;
+    }
+    .why-icon-wrap {
+        width: 90px;
+        height: 90px;
+        font-size: 32px;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .why-grid {
+        grid-template-columns: 1fr;
+    }
+    .why-title {
+        font-size: 32px;
+    }
+    .why-card {
+        flex-direction: column;
+        text-align: center;
+    }
+    .why-content h3 {
+        margin-top: 10px;
+    }
+}

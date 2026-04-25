@@ -1,0 +1,565 @@
+.tp-loading {
+    padding: 100px;
+    text-align: center;
+    font-size: 22px;
+    color: #555;
+}
+
+.tp-page-wrapper {
+    background: #f4f6f9;
+    min-height: 100vh;
+}
+
+.tp-hero-banner {
+    height: 450px;
+    width: 100%;
+    background-size: cover !important;
+    background-position: center !important;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+}
+
+.tp-hero-banner-content h1 {
+    font-size: 52px;
+    font-weight: 900;
+    margin-bottom: 10px;
+    text-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+
+.tp-hero-banner-content p {
+    font-size: 20px;
+    opacity: 0.9;
+    letter-spacing: 1px;
+}
+
+.tp-container {
+    max-width: 1200px;
+    margin: -100px auto 0;
+    padding: 0 20px 80px;
+    position: relative;
+    z-index: 5;
+}
+
+/* Back Button - Bottom */
+.tp-back-btn-bottom {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: #fff;
+    border: 1.5px solid #1a1a2e;
+    color: #1a1a2e;
+    padding: 10px 80px;
+    border-radius: 40px;
+    font-size: 18px;
+    font-weight: 800;
+    cursor: pointer;
+    transition: all 0.25s;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    width: auto;
+    justify-content: center;
+}
+
+.tp-back-btn-bottom:hover {
+    background: #1a1a2e;
+    color: white;
+    transform: translateY(-2px);
+}
+
+/* Hero */
+.tp-hero {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    background: #fff;
+    border-radius: 24px;
+    padding: 40px;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.08);
+    margin-bottom: 36px;
+}
+
+.tp-hero-img-wrap {
+    flex-shrink: 0;
+}
+
+.tp-hero-img {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    object-fit: cover;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.15);
+    border: 4px solid #e6af2e;
+}
+
+.tp-hero-info {
+    flex: 1;
+}
+
+.tp-name {
+    font-size: 32px;
+    font-weight: 800;
+    color: #1a1a2e;
+    margin: 0 0 14px;
+}
+
+.tp-subject, .tp-exp {
+    font-size: 18px;
+    color: #444;
+    margin-bottom: 8px;
+}
+
+.tp-contact-info-list {
+    margin: 14px 0 10px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.tp-contact-item {
+    font-size: 14px;
+    font-weight: 600;
+    color: #1a1a2e;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background: #f8f9fb;
+    padding: 10px 20px;
+    border-radius: 40px;
+    border: 1.5px solid #e1e4e8;
+    transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.tp-contact-item svg {
+    color: #e6af2e;
+}
+
+.tp-contact-item:hover {
+    background: #1a1a2e;
+    color: #fff;
+    border-color: #1a1a2e;
+    transform: translateY(-3px);
+    box-shadow: 0 4px 15px rgba(26, 26, 46, 0.2);
+}
+
+.tp-contact-item:hover svg {
+    color: #fff;
+    transform: scale(1.1);
+}
+
+.tp-desc {
+    font-size: 16px;
+    color: #666;
+    line-height: 1.7;
+    margin: 16px 0 20px;
+    overflow-wrap: break-word;
+    word-break: break-word;
+}
+
+.tp-rating-display {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.tp-rating-text {
+    font-size: 18px;
+    font-weight: 700;
+    color: #1a1a2e;
+    margin-left: 8px;
+}
+
+/* Sections */
+.tp-section {
+    background: #fff;
+    border-radius: 20px;
+    padding: 36px 40px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+    margin-bottom: 28px;
+}
+
+.tp-section-title {
+    font-size: 22px;
+    font-weight: 800;
+    color: #1a1a2e;
+    margin: 0 0 24px;
+    padding-bottom: 14px;
+    border-bottom: 2px solid #f0f2f5;
+}
+
+/* Stars input */
+.tp-stars-input {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.tp-my-rating {
+    font-size: 16px;
+    color: #555;
+    margin-left: 16px;
+    font-weight: 600;
+}
+
+/* Review Form */
+.tp-review-form {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.tp-textarea {
+    border: 2px solid #e1e4e8;
+    border-radius: 14px;
+    padding: 16px 20px;
+    font-size: 16px;
+    resize: vertical;
+    outline: none;
+    font-family: inherit;
+    transition: border-color 0.3s;
+    color: #333;
+    width: 100%; /* Make it full width of container */
+}
+
+.tp-textarea:focus {
+    border-color: #e6af2e;
+}
+
+.tp-submit-btn {
+    align-self: center;
+    background: #1a1a2e;
+    color: white;
+    border: none;
+    padding: 12px 32px;
+    border-radius: 14px;
+    font-size: 18px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s;
+    width: 50%;
+}
+
+.tp-submit-btn:hover {
+    background: #0f3460;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 18px rgba(15,52,96,0.35);
+}
+
+.tp-success-msg {
+    color: #27ae60;
+    font-weight: 600;
+    font-size: 15px;
+}
+
+/* Reviews List */
+.tp-no-reviews {
+    color: #888;
+    font-size: 16px;
+    text-align: center;
+    padding: 20px 0;
+}
+
+.tp-reviews-list {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.tp-review-card {
+    background: #f8f9fb;
+    border-radius: 14px;
+    padding: 22px 28px;
+    border-left: 4px solid #e6af2e;
+    transition: box-shadow 0.2s;
+}
+
+.tp-review-card:hover {
+    box-shadow: 0 4px 16px rgba(0,0,0,0.07);
+}
+
+.tp-review-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 14px;
+}
+
+.tp-review-actions {
+    display: flex;
+    gap: 6px;
+}
+
+.tp-btn-small {
+    width: 32px !important;
+    height: 32px !important;
+    padding: 0 !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    border-radius: 6px !important;
+    border: none !important;
+    cursor: pointer !important;
+    transition: all 0.2s !important;
+    font-size: 14px !important;
+    color: white !important;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1) !important;
+}
+
+.tp-btn-small:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+}
+
+.tp-btn-edit, .tp-btn-save {
+    background-color: #3498db !important;
+}
+
+.tp-btn-edit:hover, .tp-btn-save:hover {
+    background-color: #2980b9 !important;
+}
+
+.tp-btn-delete, .tp-btn-cancel {
+    background-color: #e74c3c !important;
+}
+
+.tp-btn-delete:hover, .tp-btn-cancel:hover {
+    background-color: #c0392b !important;
+}
+
+.tp-edit-review-container {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 5px;
+}
+
+.tp-edit-textarea {
+    width: 100%;
+    min-height: 80px;
+    padding: 12px;
+    border: 1.5px solid #e1e4e8;
+    border-radius: 10px;
+    outline: none;
+    font-family: inherit;
+    resize: vertical;
+}
+
+.tp-edit-textarea:focus {
+    border-color: #e6af2e;
+}
+
+.tp-edit-actions {
+    display: flex;
+    gap: 8px;
+    justify-content: flex-end;
+}
+
+.tp-reviewer-name {
+    display: block;
+    font-size: 16px;
+    font-weight: 700;
+    color: #1a1a2e;
+}
+
+.tp-review-date {
+    font-size: 13px;
+    color: #999;
+}
+
+.tp-review-text {
+    font-size: 16px;
+    color: #444;
+    line-height: 1.6;
+    margin: 0;
+    overflow-wrap: break-word;
+    word-break: break-word;
+}
+
+.tp-courses-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 25px;
+    margin-top: 25px;
+}
+
+.tp-course-card {
+    background: #fff;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+    cursor: pointer;
+    transition: all 0.35s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    border: 1px solid #f0f2f5;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+}
+
+.tp-course-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.12);
+    border-color: #e6af2e;
+}
+
+.tp-course-img-wrap {
+    height: 180px;
+    position: relative;
+    overflow: hidden;
+}
+
+.tp-course-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s;
+}
+
+.tp-course-body {
+    padding: 22px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.tp-course-title {
+    font-size: 19px;
+    font-weight: 800;
+    color: #1a1a2e;
+    margin: 0 0 12px;
+    line-height: 1.4;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    height: 2.8em;
+}
+
+.tp-course-meta {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 20px;
+}
+
+.tp-course-rating {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 14px;
+    font-weight: 700;
+    color: #1a1a2e;
+}
+
+.tp-course-stats {
+    display: flex;
+    gap: 15px;
+    font-size: 13px;
+    color: #666;
+    font-weight: 600;
+}
+
+.tp-course-footer {
+    padding-top: 15px;
+    border-top: 1.5px solid #f0f2f5;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.tp-course-price-wrap {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.tp-course-price {
+    font-size: 20px;
+    font-weight: 850;
+    color: #1a1a2e;
+}
+
+.tp-course-old-price {
+    font-size: 14px;
+    text-decoration: line-through;
+    color: #999;
+}
+
+.tp-course-new-price {
+    font-size: 20px;
+    font-weight: 850;
+    color: #e67e22;
+}
+
+.tp-course-more {
+    font-size: 13px;
+    font-weight: 700;
+    color: #e6af2e;
+    transition: transform 0.2s;
+}
+
+.tp-course-card:hover .tp-course-more {
+    transform: translateX(4px);
+}
+
+/* Responsive */
+@media (max-width: 650px) {
+    .tp-hero {
+        flex-direction: column;
+        text-align: center;
+        gap: 24px;
+        padding: 30px 20px;
+    }
+    .tp-rating-display {
+        justify-content: center;
+    }
+    .tp-section {
+        padding: 28px 20px;
+    }
+    .tp-courses-grid {
+        grid-template-columns: 1fr;
+    }
+}
+/* Admin Reply Styles in Teacher Profile */
+.tp-admin-reply {
+    margin-top: 18px;
+    padding: 16px 20px;
+    background: rgba(230, 175, 46, 0.07);
+    border-radius: 12px;
+    border-left: 4px solid #e6af2e;
+    position: relative;
+}
+
+.tp-admin-reply-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 8px;
+}
+
+.tp-admin-badge {
+    background: #1a1a2e;
+    color: #fff;
+    font-size: 10px;
+    font-weight: 800;
+    text-transform: uppercase;
+    padding: 3px 8px;
+    border-radius: 4px;
+    letter-spacing: 0.5px;
+}
+
+.tp-reply-title {
+    font-size: 13px;
+    font-weight: 800;
+    color: #1a1a2e;
+}
+
+.tp-reply-text {
+    font-size: 14px;
+    color: #555;
+    line-height: 1.6;
+    margin: 0;
+    font-style: italic;
+}

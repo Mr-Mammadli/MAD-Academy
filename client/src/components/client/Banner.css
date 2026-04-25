@@ -1,0 +1,40 @@
+.common-banner {
+    height: 450px;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    margin-bottom: 0;
+}
+
+.banner-title {
+    font-size: 48px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+    text-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+.banner-breadcrumb {
+    font-size: 16px;
+    font-weight: 500;
+    color: rgba(255, 255, 255, 0.8);
+}
+
+.banner-breadcrumb span {
+    color: #e6af2e;
+}
+
+@media screen and (max-width: 768px) {
+    .common-banner {
+        height: 300px;
+    }
+    .banner-title {
+        font-size: 32px;
+    }
+}
